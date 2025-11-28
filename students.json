@@ -1,0 +1,22 @@
+[
+    {
+        "student_id": "101",
+        "name": "Ahmed Ali",
+        "group": "G1"
+    },
+    {
+        "student_id": "102",
+        "name": "Sana B.",
+        "group": "G1"
+    },
+    {
+        "student_id": "201",
+        "name": "ali ben",
+        "group": "1"
+    },
+    {
+        "student_id": "201",
+        "name": "ali ben",
+        "group": "1"
+    }
+]
